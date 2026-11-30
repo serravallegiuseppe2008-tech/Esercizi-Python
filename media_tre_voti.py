@@ -1,0 +1,8 @@
+print("Inserisci tre voti: ")
+voto1 = int(input("Inserisci il primo voto: "))
+voto2 = int(input("Inserisci il secondo voto: "))
+voto3 = int(input("Inserisci il terzo voto: "))
+
+media = (voto1 + voto2 + voto3) / 3
+
+print("La tua media è: ", media)
